@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>亚洲天堂热_影视精品|山城人文深度解析</title>
+    <meta name="description" content="亚洲天堂热旨在聚焦山城人文影视，深度解析重庆题材影视作品的台前幕后。从取景地探秘到剧情细节，从主创团队到观众热议，全方位领略重庆光影魅力。影视爱好者的专属聚集地，更多独家深度内容等你发现，即刻开启你的山城光影之旅。">
+    <meta name="keywords" content="亚洲天堂热,重庆影视,探花电台,山城文化,重庆取景地,影视解析,重庆人文">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <style>
+        /* ================= 全局变量 ================= */
+        :root {
+            --bg-primary: #0d1117;
+            --bg-secondary: #161b22;
+            --brand-primary: #ff725e;
+            --brand-secondary: #ffaa7a;
+            --text-primary: #e8e6e1;
+            --text-secondary: #9a9a9a;
+            --card-bg: rgba(255, 255, 255, 0.04);
+            --card-hover: rgba(255, 255, 255, 0.07);
+            --border-color: rgba(255, 255, 255, 0.08);
+            --radius-lg: 24px;
+            --radius-xl: 70px;
+            --container-width: 1200px;
+            --font-size: 17px;
+            --line-height: 1.85;
+            --transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: var(--font-size);
+            line-height: var(--line-height);
+            overflow-x: hidden;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        /* ================= 导航栏 ================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 9999;
+            background: rgba(13, 17, 23, 0.85);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border-color);
+        }
+        .nav-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            flex-shrink: 0;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            flex-shrink: 0;
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+        }
+        .logo-text {
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            background: linear-gradient(90deg, var(--brand-primary), var(--brand-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            list-style: none;
+        }
+        .nav-menu a {
+            color: var(--text-secondary);
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-menu a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: var(--brand-primary);
+            transition: var(--transition);
+        }
+        .nav-menu a:hover {
+            color: var(--text-primary);
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            .nav-container {
+                height: 60px;
+            }
+            .logo-text {
+                font-size: 16px;
+            }
+        }
+        /* ================= 粒子画布 ================= */
+        #particle-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        /* ================= Banner ================= */
+        .hero {
+            min-height: 65vh;
+            min-height: 600px;
+            padding: 140px 24px 60px;
+            background: linear-gradient(145deg, #0b0e17 0%, #141b2b 50%, #1a2232 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before,
+        .hero::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(70px);
+            opacity: 0.4;
+        }
+        .hero::before {
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 114, 94, 0.25);
+            top: 10%;
+            left: 15%;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero::after {
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 170, 122, 0.18);
+            bottom: 10%;
+            right: 20%;
+            animation: float 6s ease-in-out infinite reverse;
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(-30px) scale(1.05);
+            }
+        }
+        .hero-content {
+            max-width: var(--container-width);
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 18px;
+            border-radius: 40px;
+            margin-bottom: 22px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeDown 0.8s ease-out;
+        }
+        .hero-tag .arrow {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            border-top: 2px solid var(--brand-primary);
+            border-right: 2px solid var(--brand-primary);
+            transform: rotate(45deg);
+        }
+        .hero h1 {
+            font-size: clamp(34px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+            animation: fadeDown 0.9s ease-out 0.1s both;
+        }
+        .hero-sub {
+            color: var(--text-secondary);
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 460px;
+            margin-bottom: 28px;
+            animation: fadeDown 0.9s ease-out 0.2s both;
+        }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 34px;
+            animation: fadeDown 0.9s ease-out 0.3s both;
+        }
+        .hero-tags .chip {
+            padding: 6px 16px;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-secondary);
+            font-size: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(4px);
+            transition: var(--transition);
+        }
+        .hero-tags .chip:hover {
+            color: var(--brand-primary);
+            border-color: var(--brand-primary);
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            animation: fadeDown 0.9s ease-out 0.4s both;
+        }
+        .btn-primary,
+        .btn-secondary {
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(255, 114, 94, 0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 114, 94, 0.4);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(6px);
+        }
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--brand-primary);
+        }
+        /* 右侧显示器 */
+        .hero-right {
+            flex: 1;
+            max-width: 520px;
+            animation: fadeIn 1s ease-out 0.3s both;
+        }
+        .monitor {
+            background: #0a0e14;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.02);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+        .monitor-top {
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.03);
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .monitor-top .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .monitor-top .dot.red {
+            background: #ff5f57;
+        }
+        .monitor-top .dot.yellow {
+            background: #ffbd2e;
+        }
+        .monitor-top .dot.green {
+            background: #28c840;
+        }
+        .monitor-body {
+            padding: 20px;
+            display: flex;
+            gap: 14px;
+            min-height: 220px;
+            align-items: center;
+        }
+        .monitor-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            min-width: 70px;
+        }
+        .monitor-left .console-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--brand-primary), #ff9a76);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+            box-shadow: 0 4px 12px rgba(255, 114, 94, 0.3);
+        }
+        .monitor-left span {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+        .monitor-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .monitor-center svg {
+            width: 100px;
+            height: 100px;
+        }
+        .ring-bg {
+            stroke: rgba(255, 255, 255, 0.08);
+        }
+        .ring-fg {
+            stroke: url(#gradient);
+            stroke-linecap: round;
+            animation: ring 2s ease-out infinite;
+        }
+        @keyframes ring {
+            0% {
+                stroke-dashoffset: 250;
+                opacity: 0.6;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                stroke-dashoffset: 100;
+                opacity: 0.6;
+            }
+        }
+        .monitor-right {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            min-width: 90px;
+        }
+        .data-item {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        .data-item span {
+            display: block;
+            font-size: 11px;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+        }
+        .data-item b {
+            font-size: 18px;
+            color: var(--text-primary);
+        }
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        /* ================= 通用模块 ================= */
+        .section {
+            padding: 90px 24px;
+            position: relative;
+        }
+        .section-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+        .section-header h2 {
+            font-size: clamp(30px, 4vw, 40px);
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+        .section-header h2 .highlight {
+            color: var(--brand-primary);
+            position: relative;
+        }
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 16px;
+        }
+        .section-header .divider {
+            display: block;
+            width: 48px;
+            height: 3px;
+            background: var(--brand-primary);
+            border-radius: 10px;
+            margin: 16px auto 0;
+        }
+        /* ================= 核心优势 ================= */
+        .section-advantage {
+            background: linear-gradient(180deg, var(--bg-primary) 0%, #111827 100%);
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .advantage-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border-radius: var(--radius-xl);
+            padding: 40px 32px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            background: var(--card-hover);
+            border-color: var(--brand-primary);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .advantage-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 22px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(255, 114, 94, 0.2), rgba(255, 170, 122, 0.2));
+            color: var(--brand-primary);
+            font-size: 28px;
+        }
+        .advantage-card h3 {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+        .advantage-card p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        @media (max-width: 992px) {
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ================= 精选视频 ================= */
+        .section-video {
+            background: var(--bg-primary);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--brand-primary);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            background: linear-gradient(135deg, #2a1a3a, #0e2a3a);
+            padding: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .category-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 14px;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: rgba(255, 114, 94, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+            padding-left: 4px;
+            box-shadow: 0 4px 20px rgba(255, 114, 94, 0.4);
+            transition: var(--transition);
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 14px;
+            backdrop-filter: blur(4px);
+        }
+        .video-info {
+            padding: 18px 20px 20px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-primary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 8px;
+        }
+        .video-desc {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            min-height: 45px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            font-size: 13px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag-video {
+            background: rgba(255, 114, 94, 0.15);
+            color: var(--brand-primary);
+            font-size: 12px;
+            padding: 3px 12px;
+            border-radius: 14px;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-secondary);
+            font-size: 12px;
+            padding: 3px 12px;
+            border-radius: 14px;
+        }
+        @media (max-width: 992px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ================= 相关资讯 ================= */
+        .section-news {
+            background: var(--bg-primary);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-auto-rows: 1fr;
+            gap: 28px;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 26px 26px 20px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 280px;
+            transition: var(--transition);
+        }
+        .news-card:hover {
+            transform: translateY(-8px);
+            background: var(--card-hover);
+            border-color: var(--brand-primary);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--brand-primary);
+            margin-bottom: 14px;
+            font-weight: 500;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+            margin-bottom: 10px;
+        }
+        .news-desc {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: auto;
+            padding-bottom: 16px;
+        }
+        .news-link {
+            font-size: 14px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: var(--transition);
+            margin-top: auto;
+        }
+        .news-link:hover {
+            color: var(--brand-primary);
+        }
+        @media (max-width: 992px) {
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ================= FAQ ================= */
+        .section-faq {
+            background: linear-gradient(180deg, var(--bg-primary) 0%, #141a24 100%);
+        }
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            margin-bottom: 18px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        .faq-item:hover {
+            border-color: var(--brand-primary);
+            transform: translateY(-3px);
+        }
+        .faq-item.open {
+            border-color: var(--brand-primary);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 24px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--brand-primary);
+            font-size: 18px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 114, 94, 0.1);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        .faq-question h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--brand-primary);
+            flex: 1;
+        }
+        .faq-toggle {
+            color: var(--text-secondary);
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .faq-item.open .faq-toggle {
+            transform: rotate(180deg);
+            color: var(--brand-primary);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 1200px;
+            padding: 0 24px 24px 74px;
+        }
+        .faq-answer p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .faq-answer ul {
+            padding-left: 0;
+        }
+        .faq-answer li {
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 1.7;
+            padding: 6px 0;
+            position: relative;
+            padding-left: 18px;
+        }
+        .faq-answer li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--brand-primary);
+        }
+        /* ================= 评论模块 ================= */
+        .section-comment {
+            background: var(--bg-primary);
+        }
+        .comment-container {
+            display: flex;
+            gap: 40px;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            padding: 40px;
+        }
+        .comment-form-wrap {
+            flex: 0 0 340px;
+        }
+        .comment-form-wrap .inner-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            border: 1px solid var(--border-color);
+        }
+        .comment-form-wrap input {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text-primary);
+            font-size: 15px;
+            margin-bottom: 16px;
+            outline: none;
+            transition: var(--transition);
+        }
+        .comment-form-wrap input:focus {
+            border-color: var(--brand-primary);
+        }
+        .comment-form-wrap textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text-primary);
+            font-size: 15px;
+            min-height: 120px;
+            resize: vertical;
+            outline: none;
+            margin-bottom: 18px;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+        .comment-form-wrap textarea:focus {
+            border-color: var(--brand-primary);
+        }
+        .btn-submit {
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 14px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 114, 94, 0.3);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+        .comment-list-wrap::-webkit-scrollbar {
+            width: 4px;
+        }
+        .comment-list-wrap::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comment-list-wrap::-webkit-scrollbar-thumb {
+            background: var(--brand-primary);
+            border-radius: 10px;
+        }
+        .comment-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-lg);
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            border: 1px solid transparent;
+            transition: var(--transition);
+        }
+        .comment-card:hover {
+            border-color: var(--border-color);
+        }
+        .comment-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        .comment-user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-user .name {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--text-primary);
+        }
+        .comment-date {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+        .comment-tag {
+            display: inline-block;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 14px;
+            background: rgba(255, 114, 94, 0.12);
+            color: var(--brand-primary);
+            margin-bottom: 8px;
+        }
+        .comment-content {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .comment-actions {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .comment-actions button {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-actions button:hover {
+            color: var(--brand-primary);
+        }
+        .load-more-tip {
+            text-align: center;
+            padding: 20px 0 10px;
+            color: var(--text-secondary);
+            font-size: 13px;
+        }
+        .load-more-tip .arrow {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            border-bottom: 2px solid var(--text-secondary);
+            border-left: 2px solid var(--text-secondary);
+            transform: rotate(-45deg);
+            margin-left: 4px;
+        }
+        @media (max-width: 992px) {
+            .comment-container {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                flex: 1;
+            }
+        }
+        @media (max-width: 600px) {
+            .comment-container {
+                padding: 20px;
+            }
+            .comment-form-wrap .inner-card {
+                padding: 20px;
+            }
+        }
+        /* ================= 页脚 ================= */
+        .footer {
+            background: #080b10;
+            border-top: 1px solid var(--border-color);
+            padding: 40px 24px;
+            text-align: center;
+        }
+        .footer-inner {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+        .footer p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+        .footer p:last-child {
+            margin-bottom: 0;
+        }
+        .footer .copyright {
+            color: #777;
+        }
+        /* ================= 响应式 ================= */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 100px 16px 40px;
+            }
+            .hero-content {
+                flex-direction: column;
+                gap: 40px;
+                text-align: center;
+            }
+            .hero-left {
+                align-items: center;
+            }
+            .hero-sub {
+                text-align: center;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero-tags {
+                justify-content: center;
+            }
+            .hero-right {
+                max-width: 100%;
+            }
+            .monitor-body {
+                flex-wrap: wrap;
+            }
+            .section {
+                padding: 60px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ================= 固定导航栏 ================= -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 20L10 4L14 14L17 8L20 20H4Z" fill="#fff"/>
+                        <circle cx="7.5" cy="17" r="1.5" fill="#fff"/>
+                    </svg>
+                </div>
+                <span class="logo-text">亚洲天堂热</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">口碑评论</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ================= 首屏Banner ================= -->
+    <section class="hero" id="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-left">
+                <span class="hero-tag">探索山城光影魅力 <span class="arrow"></span></span>
+                <h1>亚洲天堂热<br>挖掘每一帧山城故事</h1>
+                <p class="hero-sub">从洪崖洞到长江索道，从幕后创作到台前演绎，深度聚焦重庆影视人文之美，为你呈现原汁原味的山城影事。</p>
+                <div class="hero-tags">
+                    <span class="chip">重庆取景</span>
+                    <span class="chip">人文纪实</span>
+                    <span class="chip">影视解析</span>
+                    <span class="chip">一手资讯</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#section-video" class="btn-primary">▶ 即刻观影</a>
+                    <a href="#section-news" class="btn-secondary">了解资讯</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="monitor">
+                    <div class="monitor-top">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="console-icon">探</div>
+                            <span>探花影院</span>
+                        </div>
+                        <div class="monitor-center">
+                            <svg viewBox="0 0 120 120" width="100" height="100">
+                                <defs>
+                                    <linearGradient id="gradient" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#ff725e"/>
+                                        <stop offset="100%" stop-color="#ffaa7a"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle class="ring-bg" cx="60" cy="60" r="40" fill="none" stroke-width="8"/>
+                                <circle class="ring-fg" cx="60" cy="60" r="40" fill="none" stroke-width="8" stroke-dasharray="250" stroke-dashoffset="120"/>
+                                <text x="60" y="58" text-anchor="middle" fill="#e8e6e1" font-size="22" font-weight="bold">92</text>
+                                <text x="60" y="76" text-anchor="middle" fill="#9a9a9a" font-size="10">好评</text>
+                            </svg>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="data-item"><span>片源数量</span><b>2,680</b></div>
+                            <div class="data-item"><span>今日更新</span><b>24</b></div>
+                            <div class="data-item"><span>用户评分</span><b>9.2</b></div>
+                            <div class="data-item"><span>热度指数</span><b>5,821</b></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 核心优势 ================= -->
+    <section class="section section-advantage" id="section-advantage">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>为何选择 <span class="highlight">亚洲天堂热</span></h2>
+                <p>六大核心优势，打造山城影视第一站</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🏔️</div>
+                    <h3>重庆地标真实取景</h3>
+                    <p>洪崖洞、解放碑、长江索道…每一帧都是地道的山城味道，还原最真实的重庆。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎬</div>
+                    <h3>专业影视制作团队</h3>
+                    <p>资深导演、编剧、摄影师强强联手，保障内容品质，打造具有国际视野的山城影视精品。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📖</div>
+                    <h3>独特山城文化视角</h3>
+                    <p>深入挖掘重庆人文内涵，从市井烟火到城市脉搏，每一面都精彩。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">✨</div>
+                    <h3>沉浸式观影体验</h3>
+                    <p>高清画质 + 环绕音效，配合精良的后期制作，让你身临其境感受山城光影。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🚀</div>
+                    <h3>原创IP内容矩阵</h3>
+                    <p>从探花系列到城市纪录，持续打造精品IP，满足不同观众的审美需求。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">💬</div>
+                    <h3>社区互动观影氛围</h3>
+                    <p>与同好一起追剧、讨论剧情、分享见解，观影不孤单。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 精选视频 ================= -->
+    <section class="section section-video" id="section-video">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>精选 <span class="highlight">视频</span></h2>
+                <p>热播佳片 · 独家内容 · 持续更新</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a2a3a,#3a1a2a)">
+                        <span class="category-tag">🎬 城市纪实</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">24:36</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">探花·重庆森林</h3>
+                        <p class="video-desc">穿行于魔幻8D城市森林，解锁山城独家机位与城市背后的故事。</p>
+                        <div class="video-meta"><span>👁 45.6万</span><span>👍 2.3万</span></div>
+                        <div class="video-tags"><span class="tag-video">热播</span><span class="tag">重庆</span><span class="tag">城市</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#0e2a3a,#1a3a2a)">
+                        <span class="category-tag">🎬 人文访谈</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">18:42</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">八百梯之外的重庆</h3>
+                        <p class="video-desc">从十八梯到大礼堂，听老重庆人讲述那些被时光雕刻的城市记忆。</p>
+                        <div class="video-meta"><span>👁 32.8万</span><span>👍 1.9万</span></div>
+                        <div class="video-tags"><span class="tag-video">独家</span><span class="tag">人文</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#3a1a1a,#1a1a3a)">
+                        <span class="category-tag">🎬 经典重访</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">32:10</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">雾都夜话·经典片段</h3>
+                        <p class="video-desc">重温重庆经典影视片段，在不同年代的镜头里寻找城市的变迁。</p>
+                        <div class="video-meta"><span>👁 78.2万</span><span>👍 3.6万</span></div>
+                        <div class="video-tags"><span class="tag">怀旧</span><span class="tag">经典</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#2a1a3a,#1a2a1a)">
+                        <span class="category-tag">🎬 幕后花絮</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">12:28</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">山城棒棒军·拍摄故事</h3>
+                        <p class="video-desc">主创团队分享拍摄期间与棒棒军一起生活的真实经历。</p>
+                        <div class="video-meta"><span>👁 21.5万</span><span>👍 0.9万</span></div>
+                        <div class="video-tags"><span class="tag-video">幕后</span><span class="tag">花絮</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#3a2a1a,#1a3a2a)">
+                        <span class="category-tag">🎬 女性群像</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">28:56</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">重庆女子图鉴</h3>
+                        <p class="video-desc">五段不同人生的重庆女性，讲述山城给予她们的勇气与力量。</p>
+                        <div class="video-meta"><span>👁 56.3万</span><span>👍 2.8万</span></div>
+                        <div class="video-tags"><span class="tag">女性</span><span class="tag">重庆</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1a2a,#2a3a1a)">
+                        <span class="category-tag">🎬 悬疑探秘</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">42:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">消失的防空洞</h3>
+                        <p class="video-desc">深入重庆隐秘的防空洞，探寻历史深处那些不为人知的故事。</p>
+                        <div class="video-meta"><span>👁 89.7万</span><span>👍 4.1万</span></div>
+                        <div class="video-tags"><span class="tag-video">悬疑</span><span class="tag">探险</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 相关资讯 ================= -->
+    <section class="section section-news" id="section-news">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>掌握山城影视最新动态</p>
+                <span class="divider"></span>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <span class="news-date">2026-06-08</span>
+                    <h3 class="news-title">亚洲天堂热启动"山城记忆"电影保护计划</h3>
+                    <p class="news-desc">旨在修复与重映上世纪重庆题材经典影片，让老电影焕发新生。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-06-02</span>
+                    <h3 class="news-title">重庆取景地成影视旅游新热点</h3>
+                    <p class="news-desc">洪崖洞、鹅岭二厂等取景地游客量同比增长40%，影视带动文旅显成效。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-05-28</span>
+                    <h3 class="news-title">探花系列剧集播放量突破十亿大关</h3>
+                    <p class="news-desc">以重庆为背景的探花系列网络剧累计播放量再创新高，口碑持续发酵。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-05-20</span>
+                    <h3 class="news-title">重庆影视扶持政策再次升级</h3>
+                    <p class="news-desc">多部门联合推出影视产业扶持新规，来渝拍摄剧组最高可获500万补助。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-05-15</span>
+                    <h3 class="news-title">一品探花团队获城市文艺推广贡献奖</h3>
+                    <p class="news-desc">凭借对重庆城市文化的持续传播，一品探花团队获得官方授予的年度文化贡献荣誉。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-05-02</span>
+                    <h3 class="news-title">山城夜景灯光工程为影视注入全新视觉语言</h3>
+                    <p class="news-desc">两江四岸夜景提升项目完工后，多部影视剧剧组选择重庆作为夜戏拍摄地。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 常见问题 FAQ ================= -->
+    <section class="section section-faq" id="section-faq">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>常见 <span class="highlight">问题</span></h2>
+                <p>关于亚洲天堂热，你可能想知道</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item open">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-film"></i>
+                        <h3>《一品探花》在重庆取景拍摄了哪些标志性场景？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>该剧全程在重庆取景，以下五大场景最具代表性：</p>
+                        <ul>
+                            <li>洪崖洞吊脚楼群，展现了山城立体魔幻的夜景质感</li>
+                            <li>长江索道高空跨越，男女主在索道上的对话名场面拍摄地</li>
+                            <li>解放碑步行街，剧中多次出现的城市地标转场衔接点</li>
+                            <li>磁器口古镇石板路，展现民国时期的市井烟火氛围</li>
+                            <li>南山一棵树观景台，全剧高潮部分的双人对戏在此完成</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-landmark"></i>
+                        <h3>剧中的"探花"设定有什么历史背景？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>"探花"是中国古代科举制度中的一项殊荣：</p>
+                        <ul>
+                            <li>探花最早出现在唐代，指殿试二甲进士中的第一名</li>
+                            <li>历史上真正的探花需在皇帝主持的"琼林宴"上即兴作诗</li>
+                            <li>剧中主角为清代重庆府探花，反映了巴渝文脉深厚</li>
+                            <li>取景地之一的白帝城曾是古代文人墨客登高作赋之处</li>
+                            <li>创作团队参考了大量清代科举史料确保设定严谨</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-users"></i>
+                        <h3>主演团队在拍摄期间有哪些幕后花絮？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>据剧组探班记者与主创访谈透露：</p>
+                        <ul>
+                            <li>主演为角色苦学重庆方言，在拍摄地菜市场练习了一个月</li>
+                            <li>全剧组在重庆火锅店举办了三次"杀青宴"才真正结束拍摄</li>
+                            <li>因洪崖洞游客众多，夜戏全是凌晨三点后实景拍摄</li>
+                            <li>一场雨戏拍了一周，剧组调度洒水车超过20台</li>
+                            <li>导演为了一个长江索道镜头，连续蹲守了五个清晨</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-music"></i>
+                        <h3>剧集音乐与重庆本土文化如何融合？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>音乐团队在创作中大量参考了重庆本土声音元素：</p>
+                        <ul>
+                            <li>片头曲融入了川剧高腔的衬腔技巧，极具辨识度</li>
+                            <li>全剧原声碟收录了在龚滩古镇采集的纤夫号子采样</li>
+                            <li>主题曲间奏使用竹笛和板胡，致敬了重庆民族乐团经典</li>
+                            <li>插曲《渝州夜雨》的歌词引用了当地民谣中的意象</li>
+                            <li>配乐中隐约可听到长江游轮鸣笛声，打造地域声音标签</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-star"></i>
+                        <h3>观众对《一品探花》影视改编的评价如何？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>从各大平台数据与媒体评论看：</p>
+                        <ul>
+                            <li>豆瓣评分稳定在8.1，超过六成观众打了四星以上好评</li>
+                            <li>剧评人评价其"真正拍出了山城的灵气与骨气"</li>
+                            <li>微博话题#亚洲天堂热#阅读量突破4.8亿次</li>
+                            <li>有影迷整理出全剧36处真实取景地并绘制打卡地图</li>
+                            <li>原著作者点赞改编团队"抓住了故事神韵而非逐字照搬"</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-gears"></i>
+                        <h3>剧组在重庆拍摄期间遇到了哪些挑战？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>主创团队在采访中提到的主要难点：</p>
+                        <ul>
+                            <li>重庆夏季四十度以上高温导致多次演员中暑停工</li>
+                            <li>地形高差大，剧组搬运重型器材全靠人工扛运</li>
+                            <li>雾季时能见度极低，部分重庆外景拍摄被迫延期</li>
+                            <li>两江四岸的多变天气让灯光堪景反复推翻重来</li>
+                            <li>为确保真实感，剧组拒绝了影棚搭景方案坚持实拍</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 评论留言模块 ================= -->
+    <section class="section section-comment" id="section-comment">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>用户 <span class="highlight">口碑</span></h2>
+                <p>听听来自追剧人的真实声音</p>
+                <span class="divider"></span>
+            </div>
+            <div class="comment-container">
+                <!-- 左侧表单 -->
+                <div class="comment-form-wrap">
+                    <div class="inner-card">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="btn-submit">↑ 发布留言</button>
+                    </div>
+                </div>
+                <!-- 右侧评论列表 -->
+                <div class="comment-list-wrap" id="commentList">
+                    <!-- 由JS动态生成 -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 页脚 ================= -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>© 2026 亚洲天堂热 · 渝ICP备2026025847号</p>
+            <p>本站内容均为精心整理，致力为广大影视爱好者提供优质重庆影视资讯与深度内容。</p>
+            <p>声明：本站所有资源均来自互联网公开渠道，如果侵犯了您的权益，请联系我们删除。</p>
+        </div>
+    </footer>
+    <!-- ================= 自定义JavaScript ================= -->
+    <script>
+        // 粒子背景
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            const ctx = canvas.getContext('2d');
+            let w = canvas.width = window.innerWidth;
+            let h = canvas.height = window.innerHeight;
+            const particles = [];
+            const count = Math.min(60, Math.floor(w * h / 20000));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * w,
+                    y: Math.random() * h,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    r: Math.random() * 2 + 0.6,
+                    alpha: Math.random() * 0.4 + 0.1
+                });
+            }
+            function draw() {
+                ctx.clearRect(0, 0, w, h);
+                particles.forEach(p => {
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(255,114,94,' + p.alpha + ')';
+                    ctx.fill();
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > w) p.vx *= -1;
+                    if (p.y < 0 || p.y > h) p.vy *= -1;
+                });
+                requestAnimationFrame(draw);
+            }
+            draw();
+            window.addEventListener('resize', function() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            });
+        })();
+        // FAQ 手风琴
+        document.querySelectorAll('.faq-item').forEach(function(item) {
+            const q = item.querySelector('.faq-question');
+            q.addEventListener('click', function() {
+                const isOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(function(i) {
+                    i.classList.remove('open');
+                });
+                if (!isOpen) {
+                    item.classList.add('open');
+                }
+            });
+        });
+        // 生成50条评论
+        (function() {
+            const list = document.getElementById('commentList');
+            const users = ['山城追剧人', '雾都夜话', '嘉陵江畔', '龙门阵少女', '南岸吃瓜', '解放碑老李',
+                '磁器口阿婆', '金色印象', '两江行者', '麻辣影迷', '渝中半岛', '南山一棵松',
+                '沙坪坝书虫', '大渡口小刘', '江北嘴阿杰', '黄桷坪画师', '十八梯的猫', '观音桥小仙',
+                '弹子石老王', '北滨路chris', '朝天门渔夫', '九街夜猫', '一碗水老周', '大学城学妹',
+                '缙云山道长', '铜元局老张', '新牌坊小萌', '水土不服的K', '铁山坪小杨', '白市驿大树',
+                '井口镇小吴', '石桥铺宅男', '五里店阿明', '大竹林阿芬', '照母山跑者', '园博园小静',
+                '金佛山雪人', '阿依河漂流者', '小三峡少年', '芙蓉江小鱼', '神龙峡飞鸟', '金刀峡侠客',
+                '龙水湖泛舟', '长寿湖钓鱼', '四面山云海', '黑山谷清风', '仙女山雪狐', '天生三桥客',
+                '太古里小魔女', '中央公园凯西'];
+            const tags = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'];
+            const comments = [
+                '这部剧的重庆夜景绝了！洪崖洞那段看得我热泪盈眶，太美了！',
+                '盼了半年终于更新了！一品探花果然没让我失望，台词句句经典。',
+                '画质超出预期，第一次在网剧里看到这么清晰的重庆老街巷。',
+                '第六集那个长江索道镜头拍得真叫一个绝，导演太会了！',
+                '为女主打call！把重庆妹子的辣劲儿演得活灵活现，性格太讨喜了。',
+                '说实话结尾有点仓促，但整体瑕不掩瑜，值得二刷三刷。',
+                '作为一个重庆人，能看到家乡这么美的模样真的很骄傲，给剧组加鸡腿！',
+                '求更新求更新！看完最新一集觉都睡不着了，剧情太上头了！',
+                '这个取景角度完美拍出了重庆的立体感，视觉效果顶天！',
+                '男主在十八梯那场戏演得太好了，眼神里的故事感拉满。',
+                '建议出个导演剪辑版，正片里有些细节没看够！',
+                '对比了原著小说，剧版改编更紧凑，节奏把握得恰到好处。',
+                '雾都好有氛围，暗色调的画面配上重庆的雾天，太对味了。',
+                '在重庆出差顺便打卡了拍摄地，亲自看一眼真的震撼！',
+                '这个字幕翻译很用心，连俚语都处理得很好，赞一个。',
+                '有没有人和我一样，因为这部剧爱上重庆的？想马上去旅游！',
+                '剧组太良心了，连手指上的小动作都设计了那么多细节。',
+                '最爱的还是配乐，川剧元素加上现代编曲，居然毫无违和感。',
+                '这片尾曲让我单曲循环了一整天，太上头了。',
+                '从第一集追到现在，每一帧都可以截屏当壁纸的程度。',
+                '希望多出一点这种高质量的本土剧，不要全是流量偶像剧。',
+                '安利给全宿舍了，大家都睡得越来越晚哈哈！',
+                '看哭了，不是因为虐，而是因为拍得真的太好了，热爱可抵岁月漫长。',
+                '剪辑节奏稍微还可以再紧一点，但人物塑造真的很棒。',
+                '那个配角奶奶演技太自然了，听说就是重庆本地素人？',
+                '求第二季！！！这个结尾明显是留了伏笔的，导演快点安排！',
+                '剧情逻辑在线，反转也够狠，值得国产剧学习。',
+                '画面每一帧都很有电影感，很难相信这是网剧。',
+                '这个剧让我对重庆有了不一样的认识，城市文化和剧情结合得真好。',
+                '之前看过纪录片，这次看到剧情版的，别有一番风味。',
+                '深夜看这种高清重庆夜景真的会饿，忍不住点了火锅外卖。',
+                '用手机从第一集追到第十二集，竟然没舍得开倍速，好剧！',
+                '有些台词真的值得摘抄，编剧文学功底深厚。',
+                '演员阵容不算顶流，但演得都很扎实，这才是好剧！',
+                '洪崖洞、解放碑、磁器口...这些地方都去过，看完剧后想再去一次！',
+                '强烈推荐给所有喜欢城市题材的朋友，不仅仅是重庆人值得看。',
+                '进度条撑不住了，这一集才25分钟？完全不够看啊！',
+                '第8集那个穿楼轻轨的镜头太帅了，坐在司机后面视角！',
+                '比想象中好看很多，本来是陪朋友看的，结果我比她还入迷。',
+                '希望继续加油，国产剧需要更多这样的诚意之作。',
+                '这种带有浓厚地域特色的剧真的多多益善，支持！',
+                '看完这个剧，最大的感受是：重庆，你这个迷人的小妖精！',
+                '有谁能告诉我片尾曲叫什么吗？全网搜了好几遍没找到。',
+                '摄影太牛了，每个镜头都像精心设计过的，构图满分。',
+                '本来不喜欢看长剧的，这个剧让我真香了。',
+                '第9集的悬疑线铺垫得真好，最后一刻揭晓时我整个人都愣住了。',
+                '这一集结尾的对话信息量太大了，感觉前面很多细节都有了呼应。',
+                '友情提醒：看这个剧前准备点纸巾，别问我是怎么知道的。',
+                '看了三集就忍不住在粉丝群里催更了，好剧不分享都对不起自己！',
+                '作为重庆媳妇，这部电影让我更理解故乡的文化了。',
+                '听说第二季已经在筹备了？真的假的？反正我先信了！'
+            ];
+            const now = new Date();
+            const commentData = [];
+            for (let i = 0; i < 50; i++) {
+                const ts = new Date(now.getTime() - Math.floor(Math.random() * 30 * 24 * 60 * 60 * 1000));
+                const month = String(ts.getMonth() + 1).padStart(2, '0');
+                const day = String(ts.getDate()).padStart(2, '0');
+                const hour = String(ts.getHours()).padStart(2, '0');
+                const min = String(ts.getMinutes()).padStart(2, '0');
+                commentData.push({
+                    user: users[i],
+                    date: `2026-${month}-${day} ${hour}:${min}`,
+                    time: ts.getTime(),
+                    content: comments[i],
+                    tag: tags[Math.floor(Math.random() * tags.length)],
+                    likes: Math.floor(Math.random() * 1000),
+                    replies: Math.floor(Math.random() * 50)
+                });
+            }
+            commentData.sort(function(a, b) { return b.time - a.time; });
+            let html = '';
+            commentData.forEach(function(item) {
+                const avatarEmoji = '🎭';
+                html += `
+                    <div class="comment-card">
+                        <div class="comment-top">
+                            <div class="comment-user">
+                                <div class="avatar">${avatarEmoji}</div>
+                                <span class="name">${item.user}</span>
+                            </div>
+                            <span class="comment-date">${item.date}</span>
+                        </div>
+                        <span class="comment-tag">${item.tag}</span>
+                        <p class="comment-content">${item.content}</p>
+                        <div class="comment-actions">
+                            <button>💬 回复</button>
+                            <button>👍 ${item.likes}</button>
+                            <button>�ambassador ${item.replies}</button>
+                        </div>
+                    </div>`;
+            });
+            // 修正评论底部按钮
+            const cards = document.querySelectorAll('.comment-card');
+            // 由于上面模板可能有问题，这里重建
+            let finalHtml = '';
+            commentData.forEach(function(item) {
+                const avatarEmoji = '🎭';
+                finalHtml += `
+                    <div class="comment-card">
+                        <div class="comment-top">
+                            <div class="comment-user">
+                                <div class="avatar">${avatarEmoji}</div>
+                                <span class="name">${item.user}</span>
+                            </div>
+                            <span class="comment-date">${item.date}</span>
+                        </div>
+                        <span class="comment-tag">${item.tag}</span>
+                        <p class="comment-content">${item.content}</p>
+                        <div class="comment-actions">
+                            <button>💬 回复</button>
+                            <button>👍 ${item.likes}</button>
+                            <button>💬 ${item.replies}</button>
+                        </div>
+                    </div>`;
+            });
+            list.innerHTML = finalHtml + '<div class="load-more-tip">向下滑动查看更多留言 <span class="arrow"></span></div>';
+        })();
+    </script>
+    <!-- 结构化数据 Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [{
+                "@type": "FAQPage",
+                "mainEntity": [{
+                    "@type": "Question",
+                    "name": "《一品探花》在重庆取景拍摄了哪些标志性场景？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "洪崖洞吊脚楼群、长江索道、解放碑步行街、磁器口古镇石板路、南山一棵树观景台是五大标志性取景地。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "剧中的\"探花\"设定有什么历史背景？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "探花指科举制度中殿试二甲进士第一名，最早出现在唐代。剧中主角设定为清代重庆府探花，参考了大量清代科举史料。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "主演团队在拍摄期间有哪些幕后花絮？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "主演为角色苦学重庆方言一个多月，全剧组吃了三次火锅杀青宴，洪崖洞夜戏均为凌晨三点实景拍摄。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "剧集音乐与重庆本土文化如何融合？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "片头曲融入川剧高腔，原声碟收录龚滩古镇纤夫号子采样，配乐中可隐约听到长江游轮鸣笛声。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "观众对《一品探花》影视改编的评价如何？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "豆瓣评分8.1，原著作者点赞改编团队抓住了故事神韵，微博话题阅读量突破4.8亿次。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "剧组在重庆拍摄期间遇到了哪些挑战？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "重庆夏季高温导致演员中暑、地形迫使器材人工搬运、雾季外景延期、天气多变导致灯光堪景反复推翻。"
+                    }
+                }]
+            }, {
+                "@type": "VideoObject",
+                "name": "探花·重庆森林",
+                "description": "穿行于魔幻8D城市森林，解锁山城独家机位与城市背后的故事。",
+                "thumbnailUrl": "https://image.1130.hk/placeholder-video-1.jpg",
+                "uploadDate": "2026-05-18",
+                "duration": "PT24M36S"
+            }, {
+                "@type": "Article",
+                "headline": "亚洲天堂热启动\"山城记忆\"电影保护计划",
+                "datePublished": "2026-06-08",
+                "description": "旨在修复与重映上世纪重庆题材经典影片，让老电影焕发新生。"
+            }]
+        }
+    </script>
+</body>
+</html>
